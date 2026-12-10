@@ -1,216 +1,216 @@
 
-/* =========================
-   GLOBAL STYLES
-========================= */
+/* =========================================
+   CAMZILLA - COMPLETE WEBSITE CSS
+   Desktop | Tablet | Mobile Responsive
+========================================= */
 
+/* 1. GLOBAL SETTINGS */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+    min-height: 100%;
+}
+
 body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     font-family: 'Segoe UI', Arial, sans-serif;
-    color: #252525;
-    background: #ffffff;
+    background: #f5f6fa;
+    color: #333;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
 }
 
 a {
     text-decoration: none;
 }
 
-img {
-    max-width: 100%;
+button,
+input,
+textarea {
+    font-family: inherit;
 }
 
-.main-nav {
-    background: #101820;
+/* Keep page content between navbar and footer */
+main,
+.contact-main {
+    flex: 1 0 auto;
+    width: 100%;
+}
+
+/* 2. NAVBAR */
+.main-nav,
+.cam-navbar {
+    width: 100%;
+    background: #17243b;
     padding: 15px 0;
+    position: relative;
+    z-index: 1000;
 }
 
-.navbar-brand {
-    color: #ffc107 !important;
+.main-nav .navbar-brand,
+.cam-navbar .navbar-brand {
+    color: #fff !important;
+    font-size: 25px;
+    font-weight: 800;
     letter-spacing: 1px;
 }
 
-.nav-link {
-    color: #ffffff !important;
-    margin: 0 7px;
+.main-nav .nav-link,
+.cam-navbar .nav-link {
+    color: #fff !important;
+    font-size: 15px;
     font-weight: 500;
+    margin-left: 15px;
     transition: 0.3s;
 }
 
-.nav-link:hover,
-.nav-link.active {
-    color: #ffc107 !important;
+.main-nav .nav-link:hover,
+.cam-navbar .nav-link:hover,
+.main-nav .nav-link.active,
+.cam-navbar .nav-link.active {
+    color: #ffb3b3 !important;
 }
 
-.btn-warning {
-    background: #ffc107;
-    border-color: #ffc107;
-    color: #101820;
-    font-weight: 600;
+.navbar-toggler {
+    border: 1px solid rgba(255,255,255,0.6) !important;
+    padding: 7px 10px;
 }
 
-.btn-warning:hover {
-    background: #e0a800;
-    border-color: #e0a800;
-    color: #101820;
+.navbar-toggler:focus {
+    box-shadow: none;
 }
 
-/* =========================
-   HOME HERO SECTION
-========================= */
-
+/* 3. HERO SECTION */
 .hero {
-    background: linear-gradient(120deg, #101820, #263d50);
+    width: 100%;
+    min-height: 500px;
+    background: linear-gradient(90deg, #17243b, #344b69);
+    display: flex;
+    align-items: center;
     color: white;
-    padding: 90px 0;
-    overflow: hidden;
+    padding: 70px 0;
 }
 
 .hero h1 {
-    font-size: 53px;
+    font-size: clamp(32px, 5vw, 55px);
     font-weight: 800;
-    line-height: 1.2;
-    margin: 20px 0;
-}
-
-.hero h1 span {
-    color: #ffc107;
+    margin-bottom: 20px;
 }
 
 .hero p {
-    color: #d4dce3;
-    font-size: 17px;
+    font-size: 18px;
     line-height: 1.8;
-    margin-bottom: 30px;
+    margin-bottom: 25px;
 }
 
-.offer-label {
-    background: #ffc107;
-    color: #101820;
-    padding: 9px 16px;
-    border-radius: 30px;
-    font-size: 12px;
-    font-weight: bold;
-}
-
-.hero-img {
+.hero img {
     width: 100%;
-    max-width: 500px;
-    height: 380px;
-    object-fit: cover;
-    border-radius: 20px;
-    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    max-height: 430px;
+    object-fit: contain;
 }
 
-/* =========================
-   SECTION HEADINGS
-========================= */
-
-.section-heading {
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-.section-heading h2 {
-    font-size: 35px;
-    font-weight: 800;
-    color: #101820;
-    margin-bottom: 12px;
-}
-
-.section-heading p {
-    color: #777;
-    font-size: 16px;
-}
-
-.section-light {
-    background: #f4f6f8;
-}
-
-/* =========================
-   BENEFITS
-========================= */
-
-.benefit {
-    background: white;
-    padding: 28px 15px;
-    border-radius: 12px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
-    height: 100%;
-    font-size: 30px;
+/* 4. BUTTONS */
+.custom-btn,
+.shop-btn {
+    display: inline-block;
+    background: #b64f61;
+    color: #fff;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
     transition: 0.3s;
 }
 
-.benefit:hover {
-    transform: translateY(-7px);
+.custom-btn:hover,
+.shop-btn:hover {
+    background: #17243b;
+    color: #fff;
+}
+
+/* 5. COMMON SECTION HEADING */
+.section-heading,
+.section-title {
+    text-align: center;
+    color: #17243b;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+/* 6. BENEFITS SECTION */
+.benefit {
+    background: #fff;
+    padding: 25px 18px;
+    border-radius: 10px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
 }
 
 .benefit h5 {
-    font-size: 18px;
+    color: #17243b;
     font-weight: 700;
-    margin-top: 12px;
+    margin: 12px 0;
 }
 
-.benefit p {
-    color: #777;
-    font-size: 14px;
-    margin-bottom: 0;
-}
-
-/* =========================
-   CATEGORY CARDS
-========================= */
-
+/* 7. CATEGORY CARDS */
 .category-card {
-    background: white;
-    border-radius: 15px;
+    background: #fff;
+    border-radius: 12px;
     overflow: hidden;
-    text-align: center;
-    padding-bottom: 25px;
+    height: 100%;
     box-shadow: 0 5px 20px rgba(0,0,0,0.08);
     transition: 0.3s;
-    height: 100%;
 }
 
 .category-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-6px);
 }
 
 .category-card img {
     width: 100%;
-    height: 250px;
+    height: 220px;
     object-fit: cover;
 }
-.category-card h4 {
-    font-size: 22px;
+
+.category-card h5 {
+    color: #17243b;
     font-weight: 700;
-    margin: 20px 0 12px;
+    padding: 15px;
+    text-align: center;
 }
 
-.category-card a {
-    color: #b47c00;
-    font-weight: 700;
-}
-
-/* =========================
-   PRODUCT CARDS
-========================= */
-
+/* 8. PRODUCT CARDS */
 .product-card {
-    background: #ffffff;
-    border-radius: 14px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.09);
-    transition: 0.3s;
     height: 100%;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
 }
 
 .product-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 30px rgba(0,0,0,0.14);
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
 }
 
 .product-card img {
@@ -221,160 +221,149 @@ img {
 }
 
 .product-info {
-    padding: 22px;
+    padding: 20px;
+    text-align: center;
 }
 
 .product-info h5 {
-    font-size: 19px;
+    color: #17243b;
+    font-size: 18px;
     font-weight: 700;
+    margin-bottom: 10px;
 }
 
 .product-info p {
-    color: #777;
-    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
 }
 
-.product-info p:first-of-type {
-    color: #bd8700;
-    font-size: 21px;
+.product-info .price {
+    color: #b64f61;
+    font-size: 20px;
     font-weight: 800;
+    margin-bottom: 15px;
 }
 
-.product-info .btn {
-    margin: 4px 2px;
-}
-
-/* =========================
-   OFFER SECTION
-========================= */
-
+/* 9. OFFERS SECTION */
 .offer-section {
-    background: linear-gradient(120deg, #101820, #263d50);
-    color: white;
+    background: #17243b;
+    color: #fff;
+    padding: 55px 20px;
     text-align: center;
 }
 
 .offer-section h2 {
-    font-size: 38px;
+    font-size: 34px;
     font-weight: 800;
     margin-bottom: 15px;
 }
 
 .offer-section p {
-    color: #ddd;
-    font-size: 17px;
-    margin-bottom: 25px;
+    line-height: 1.8;
 }
 
-/* =========================
-   NEWSLETTER
-========================= */
-
+/* 10. NEWSLETTER */
 .newsletter {
-    background: #f1f3f5;
+    background: #e9edf4;
+    padding: 50px 15px;
     text-align: center;
 }
 
 .newsletter h2 {
+    color: #17243b;
     font-weight: 800;
     margin-bottom: 15px;
 }
 
-/* =========================
-   INNER PAGE BANNER
-========================= */
-
-.page-banner {
-    background: linear-gradient(120deg, #101820, #304b60);
-    color: white;
-    text-align: center;
-    padding: 75px 15px;
+.newsletter .form-control {
+    min-height: 45px;
 }
 
-.page-banner h1 {
-    font-size: 42px;
-    font-weight: 800;
-    color: #ffc107;
-}
-
-.page-banner p {
-    color: #eee;
-    margin-top: 12px;
-    font-size: 17px;
-}
-
-/* =========================
-   ABOUT PAGE
-========================= */
-
-.about-img {
-    width: 100%;
-    height: 400px;
-    object-fit: cover;
-    border-radius: 15px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
-}
-
-.container h2 {
-    font-weight: 800;
-}
-
-/* CONTACT PAGE MAIN */
-.contact-main {
-    width: 100%;
-    min-height: 75vh;
-    background: #f5f6fa;
-}
-
-/* CONTACT BANNER */
+/* 11. INNER PAGE BANNER */
+.page-banner,
 .contact-banner {
     background: linear-gradient(135deg, #17243b, #344b69);
-    color: #ffffff;
+    color: #fff;
     text-align: center;
     padding: 65px 20px;
 }
 
+.page-banner h1,
 .contact-banner h1 {
     font-size: 42px;
-    font-weight: 700;
-    margin-bottom: 15px;
+    font-weight: 800;
+    margin-bottom: 12px;
 }
 
+.page-banner p,
 .contact-banner p {
     font-size: 17px;
-    color: #eeeeee;
+    color: #eee;
+    margin-bottom: 0;
 }
 
-/* CONTACT SECTION */
+/* 12. ABOUT PAGE */
+.about-img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-section {
+    padding: 60px 0;
+}
+
+.about-section h2 {
+    color: #17243b;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    color: #666;
+    line-height: 1.9;
+}
+
+/* 13. CONTACT PAGE */
+.contact-main {
+    background: #f5f6fa;
+}
+
+.contact-banner {
+    padding: 65px 20px;
+}
+
 .contact-section {
     padding-top: 65px;
     padding-bottom: 70px;
 }
 
-/* CONTACT INFORMATION */
-.contact-info {
+.contact-info,
+.contact-form {
     height: 100%;
-    background: #ffffff;
+    background: #fff;
     padding: 35px;
     border-radius: 12px;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
 }
 
-.contact-info h2 {
+.contact-info h2,
+.contact-form h2 {
     color: #17243b;
-    font-size: 28px;
-    font-weight: 700;
-    margin-bottom: 20px;
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 22px;
 }
 
 .contact-info > p {
-    color: #666666;
+    color: #666;
     line-height: 1.8;
-    margin-bottom: 30px;
+    margin-bottom: 28px;
 }
 
 .contact-detail {
-    margin-bottom: 25px;
+    margin-bottom: 23px;
 }
 
 .contact-detail h5 {
@@ -385,273 +374,214 @@ img {
 }
 
 .contact-detail p {
-    color: #555555;
-    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
     margin-bottom: 0;
 }
 
-/* CONTACT FORM */
-.contact-form {
-    height: 100%;
-    background: #ffffff;
-    padding: 35px;
-    border-radius: 12px;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
-}
-
-.contact-form h2 {
-    color: #17243b;
-    font-size: 28px;
-    font-weight: 700;
-    margin-bottom: 25px;
-}
-
 .contact-form .form-label {
-    color: #333333;
+    color: #333;
     font-weight: 600;
+    margin-bottom: 8px;
 }
 
 .contact-form .form-control {
     width: 100%;
+    min-height: 45px;
     padding: 12px 15px;
-    border: 1px solid #dddddd;
+    border: 1px solid #ddd;
     border-radius: 7px;
     font-size: 15px;
 }
 
-.contact-form .form-control:focus {
-    border-color: #b64f61;
-    box-shadow: 0 0 5px rgba(182, 79, 97, 0.2);
-    outline: none;
+.contact-form textarea.form-control {
+    min-height: 130px;
+    resize: vertical;
 }
 
-/* SEND MESSAGE BUTTON */
+.contact-form .form-control:focus {
+    border-color: #b64f61;
+    box-shadow: 0 0 5px rgba(182,79,97,0.2);
+}
+
 .contact-btn {
     background: #b64f61;
-    color: #ffffff;
+    color: #fff;
     padding: 12px 30px;
     border: none;
     border-radius: 7px;
     font-size: 16px;
-    font-weight: 600;
+    font-weight: 700;
     transition: 0.3s;
 }
 
 .contact-btn:hover {
     background: #17243b;
-    color: #ffffff;
+    color: #fff;
 }
 
-/* CONTACT FOOTER */
+/* 14. CART PAGE */
+.cart-item,
+.cart-summary {
+    background: #fff;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    margin-bottom: 20px;
+}
+
+.cart-item img {
+    width: 100%;
+    max-width: 120px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cart-summary h4 {
+    color: #17243b;
+    font-weight: 800;
+}
+
+/* 15. LOGIN AND SIGNUP */
+.auth-section {
+    flex: 1 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 15px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.09);
+}
+
+.auth-card h2 {
+    text-align: center;
+    color: #17243b;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+/* 16. FOOTER */
+.footer,
 .cam-footer {
     width: 100%;
+    flex-shrink: 0;
     background: #17243b;
-    color: #ffffff;
+    color: #fff;
     padding: 45px 0 15px;
     margin-top: auto;
     position: relative;
+    clear: both;
 }
 
+.footer h3,
 .cam-footer h3 {
     color: #ffb3b3;
     font-size: 25px;
-    font-weight: 700;
+    font-weight: 800;
     margin-bottom: 18px;
 }
 
+.footer h5,
 .cam-footer h5 {
     color: #ffb3b3;
     font-weight: 700;
     margin-bottom: 18px;
 }
 
+.footer p,
 .cam-footer p {
-    color: #dddddd;
+    color: #ddd;
     line-height: 1.8;
 }
 
+.footer a,
 .cam-footer a {
     display: block;
-    color: #dddddd;
-    text-decoration: none;
+    color: #ddd;
     margin-bottom: 12px;
+    text-decoration: none;
     transition: 0.3s;
 }
 
+.footer a:hover,
 .cam-footer a:hover {
     color: #ffb3b3;
 }
 
-
-/* =========================
-   CART PAGE
-========================= */
-
-.cart-item {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-    padding: 20px;
-    margin-bottom: 20px;
-    border: 1px solid #e5e5e5;
-    border-radius: 12px;
-    background: white;
-}
-
-.cart-item img {
-    width: 140px;
-    height: 120px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-.cart-item h5 {
-    font-weight: 700;
-}
-
-.cart-item p {
-    margin-bottom: 5px;
-    color: #777;
-}
-
-.cart-summary {
-    background: #f4f6f8;
-    padding: 25px;
-    border-radius: 12px;
-}
-
-.cart-summary h4 {
-    font-weight: 800;
-    margin-bottom: 20px;
-}
-
-.cart-summary p {
-    display: flex;
-    justify-content: space-between;
-    margin: 15px 0;
-}
-
-.cart-summary h5 {
-    display: flex;
-    justify-content: space-between;
-    font-weight: 800;
-}
-
-/* =========================
-   LOGIN AND SIGNUP
-========================= */
-
-.auth-background {
-    background: linear-gradient(120deg, #101820, #304b60);
-    min-height: 100vh;
-}
-
-.auth-section {
-    padding: 65px 15px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.auth-card {
-    background: white;
+.footer-bottom {
     width: 100%;
-    max-width: 480px;
-    padding: 38px;
-    border-radius: 18px;
-    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    border-top: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 18px;
 }
 
-.auth-card h2 {
-    font-weight: 800;
-    color: #101820;
-    margin-bottom: 10px;
+.footer-bottom p {
+    margin-bottom: 0;
 }
 
-.auth-card p {
-    color: #777;
-}
-
-.auth-card a {
-    color: #b47c00;
-    font-weight: 600;
-}
-
-.auth-card .form-control {
-    padding: 13px;
-}
-
-/* =========================
-   FOOTER
-========================= */
-
-.footer {
-    background: #101820;
-    color: white;
-    padding: 50px 0 25px;
-    margin-top: 20px;
-}
-
-.footer h3 {
-    color: #ffc107;
-    font-weight: 800;
-    margin-bottom: 20px;
-}
-
-.footer h5 {
-    color: #ffc107;
-    margin-bottom: 18px;
-    font-weight: 700;
-}
-
-.footer p {
-    color: #c3cbd2;
-    line-height: 1.8;
-    font-size: 14px;
-}
-
-.footer a {
-    color: #c3cbd2;
-    display: block;
-    margin-bottom: 10px;
-    transition: 0.3s;
-}
-
-.footer a:hover {
-    color: #ffc107;
-}
-
-.footer hr {
-    border-color: #65717c;
-    margin: 30px 0 20px;
-}
-
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
-
+/* 17. TABLET RESPONSIVE */
 @media (max-width: 991px) {
-    .hero {
-        padding: 60px 0;
+
+    .main-nav .nav-link,
+    .cam-navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
     }
 
-    .hero h1 {
-        font-size: 40px;
-    }
-
-    .hero-img {
-        height: 320px;
-    }
-
-    .navbar-nav {
+    .navbar-collapse {
         padding-top: 15px;
     }
+
+    .hero {
+        min-height: 400px;
+        text-align: center;
+    }
+
+    .hero img {
+        margin: 25px auto 0;
+        max-height: 350px;
+    }
+
+    .contact-section {
+        padding-top: 45px;
+        padding-bottom: 50px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 28px;
+    }
 }
 
+/* 18. MOBILE RESPONSIVE */
 @media (max-width: 767px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .main-nav,
+    .cam-navbar {
+        padding: 12px 0;
+    }
+
+    .main-nav .navbar-brand,
+    .cam-navbar .navbar-brand {
+        font-size: 21px;
+    }
+
     .hero {
-        text-align: center;
-        padding: 50px 0;
+        min-height: auto;
+        padding: 55px 15px;
     }
 
     .hero h1 {
@@ -662,77 +592,50 @@ img {
         font-size: 15px;
     }
 
-    .hero-img {
-        height: 260px;
+    .section-heading,
+    .section-title {
+        font-size: 26px;
     }
 
-    .section-heading h2 {
-        font-size: 28px;
+    .page-banner,
+    .contact-banner {
+        padding: 45px 15px;
     }
 
-    .page-banner h1 {
+    .page-banner h1,
+    .contact-banner h1 {
         font-size: 32px;
     }
 
-    .offer-section h2 {
-        font-size: 29px;
+    .page-banner p,
+    .contact-banner p {
+        font-size: 15px;
     }
 
-    .category-card img,
     .product-card img {
-        height: 230px;
+        height: 220px;
     }
 
-    .cart-item {
-        gap: 12px;
-        padding: 12px;
+    .category-card img {
+        height: 200px;
     }
 
-    .cart-item img {
-        width: 105px;
-        height: 100px;
-    }
-
-    .auth-card {
-        padding: 25px 20px;
+    .about-section {
+        padding: 40px 0;
     }
 
     .about-img {
         height: 280px;
     }
-}
-
-@media (max-width: 400px) {
-    .hero h1 {
-        font-size: 29px;
-    }
-
-    .cart-item {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-@media (max-width: 768px) {
-
-    .contact-banner {
-        padding: 45px 15px;
-    }
-
-    .contact-banner h1 {
-        font-size: 32px;
-    }
-
-    .contact-banner p {
-        font-size: 15px;
-    }
 
     .contact-section {
-        padding-top: 35px;
-        padding-bottom: 40px;
+        padding: 35px 12px 45px;
     }
 
     .contact-info,
     .contact-form {
         padding: 25px 20px;
+        height: auto;
     }
 
     .contact-info h2,
@@ -740,12 +643,66 @@ img {
         font-size: 23px;
     }
 
+    .contact-btn {
+        width: 100%;
+    }
+
+    .footer,
     .cam-footer {
         text-align: center;
+        padding: 35px 15px 15px;
+    }
+
+    .footer h3,
+    .cam-footer h3 {
+        font-size: 23px;
+    }
+
+    .footer-bottom {
+        margin-top: 20px;
+    }
+
+    .cart-item {
+        text-align: center;
+    }
+
+    .cart-item img {
+        margin: 0 auto 15px;
+    }
+
+    .auth-card {
+        padding: 25px 20px;
     }
 }
-    .cart-item img {
-        width: 100%;
+
+/* 19. SMALL MOBILE DEVICES */
+@media (max-width: 480px) {
+
+    .main-nav .navbar-brand,
+    .cam-navbar .navbar-brand {
+        font-size: 19px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .page-banner h1,
+    .contact-banner h1 {
+        font-size: 28px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 22px 16px;
+    }
+
+    .product-card img {
         height: 190px;
+    }
+
+    .custom-btn,
+    .shop-btn {
+        padding: 10px 20px;
     }
 }
