@@ -1,10 +1,11 @@
 
-/* =========================================
-   CAMZILLA - COMPLETE WEBSITE CSS
-   Desktop | Tablet | Mobile Responsive
-========================================= */
+/* ==========================================
+   CAMZILLA - COMPLETE WEBSITE STYLESHEET
+   Desktop, Tablet and Mobile Responsive
+========================================== */
 
-/* 1. GLOBAL SETTINGS */
+/* 1. RESET AND GLOBAL SETTINGS */
+
 * {
     margin: 0;
     padding: 0;
@@ -12,15 +13,15 @@
 }
 
 html {
-    scroll-behavior: smooth;
     min-height: 100%;
+    scroll-behavior: smooth;
 }
 
 body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    font-family: 'Segoe UI', Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     background: #f5f6fa;
     color: #333;
     overflow-x: hidden;
@@ -35,173 +36,119 @@ a {
     text-decoration: none;
 }
 
-button,
-input,
-textarea {
-    font-family: inherit;
-}
-
-/* Keep page content between navbar and footer */
-main,
-.contact-main {
+main {
     flex: 1 0 auto;
     width: 100%;
 }
 
 /* 2. NAVBAR */
-.main-nav,
+
 .cam-navbar {
     width: 100%;
-    background: #17243b;
+    background: #17243b !important;
     padding: 15px 0;
     position: relative;
     z-index: 1000;
 }
 
-.main-nav .navbar-brand,
 .cam-navbar .navbar-brand {
-    color: #fff !important;
+    color: #ffffff !important;
     font-size: 25px;
     font-weight: 800;
     letter-spacing: 1px;
 }
 
-.main-nav .nav-link,
 .cam-navbar .nav-link {
-    color: #fff !important;
+    color: #ffffff !important;
     font-size: 15px;
-    font-weight: 500;
+    font-weight: 600;
     margin-left: 15px;
     transition: 0.3s;
 }
 
-.main-nav .nav-link:hover,
 .cam-navbar .nav-link:hover,
-.main-nav .nav-link.active,
 .cam-navbar .nav-link.active {
     color: #ffb3b3 !important;
 }
 
-.navbar-toggler {
-    border: 1px solid rgba(255,255,255,0.6) !important;
-    padding: 7px 10px;
+.cam-navbar .navbar-toggler {
+    border: 1px solid #ffffff;
 }
 
-.navbar-toggler:focus {
+.cam-navbar .navbar-toggler:focus {
     box-shadow: none;
 }
 
-/* 3. HERO SECTION */
-.hero {
-    width: 100%;
-    min-height: 500px;
-    background: linear-gradient(90deg, #17243b, #344b69);
-    display: flex;
-    align-items: center;
-    color: white;
-    padding: 70px 0;
-}
+/* 3. COMMON SECTION */
 
-.hero h1 {
-    font-size: clamp(32px, 5vw, 55px);
-    font-weight: 800;
-    margin-bottom: 20px;
-}
-
-.hero p {
-    font-size: 18px;
-    line-height: 1.8;
-    margin-bottom: 25px;
-}
-
-.hero img {
-    width: 100%;
-    max-height: 430px;
-    object-fit: contain;
-}
-
-/* 4. BUTTONS */
-.custom-btn,
-.shop-btn {
-    display: inline-block;
-    background: #b64f61;
-    color: #fff;
-    padding: 12px 28px;
-    border: none;
-    border-radius: 6px;
-    font-weight: 600;
-    transition: 0.3s;
-}
-
-.custom-btn:hover,
-.shop-btn:hover {
-    background: #17243b;
-    color: #fff;
-}
-
-/* 5. COMMON SECTION HEADING */
 .section-heading,
 .section-title {
-    text-align: center;
     color: #17243b;
+    text-align: center;
     font-size: 32px;
     font-weight: 800;
     margin-bottom: 15px;
 }
 
 .section-subtitle {
-    text-align: center;
     color: #777;
+    text-align: center;
     margin-bottom: 35px;
 }
 
-/* 6. BENEFITS SECTION */
-.benefit {
-    background: #fff;
-    padding: 25px 18px;
-    border-radius: 10px;
-    text-align: center;
-    height: 100%;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+/* 4. HOME HERO SECTION */
+
+.hero {
+    min-height: 480px;
+    background: linear-gradient(135deg, #17243b, #344b69);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
 }
 
-.benefit h5 {
-    color: #17243b;
+.hero h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.hero img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: contain;
+}
+
+/* 5. BUTTONS */
+
+.custom-btn,
+.shop-btn {
+    display: inline-block;
+    background: #b64f61;
+    color: #ffffff;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 6px;
     font-weight: 700;
-    margin: 12px 0;
-}
-
-/* 7. CATEGORY CARDS */
-.category-card {
-    background: #fff;
-    border-radius: 12px;
-    overflow: hidden;
-    height: 100%;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
     transition: 0.3s;
 }
 
-.category-card:hover {
-    transform: translateY(-6px);
+.custom-btn:hover,
+.shop-btn:hover {
+    background: #17243b;
+    color: #ffffff;
 }
 
-.category-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-}
+/* 6. PRODUCT CARDS */
 
-.category-card h5 {
-    color: #17243b;
-    font-weight: 700;
-    padding: 15px;
-    text-align: center;
-}
-
-/* 8. PRODUCT CARDS */
 .product-card {
     height: 100%;
-    background: #fff;
+    background: #ffffff;
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 5px 20px rgba(0,0,0,0.08);
@@ -209,15 +156,13 @@ main,
 }
 
 .product-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    transform: translateY(-5px);
 }
 
 .product-card img {
     width: 100%;
     height: 250px;
     object-fit: cover;
-    display: block;
 }
 
 .product-info {
@@ -241,74 +186,46 @@ main,
     color: #b64f61;
     font-size: 20px;
     font-weight: 800;
-    margin-bottom: 15px;
 }
 
-/* 9. OFFERS SECTION */
+/* 7. CATEGORY CARDS */
+
+.category-card {
+    height: 100%;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.category-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.category-card h5 {
+    color: #17243b;
+    padding: 15px;
+    text-align: center;
+    font-weight: 700;
+}
+
+/* 8. OFFER SECTION */
+
 .offer-section {
     background: #17243b;
-    color: #fff;
-    padding: 55px 20px;
+    color: #ffffff;
     text-align: center;
+    padding: 55px 20px;
 }
 
 .offer-section h2 {
-    font-size: 34px;
+    font-size: 32px;
     font-weight: 800;
-    margin-bottom: 15px;
 }
 
-.offer-section p {
-    line-height: 1.8;
-}
-
-/* 10. NEWSLETTER */
-.newsletter {
-    background: #e9edf4;
-    padding: 50px 15px;
-    text-align: center;
-}
-
-.newsletter h2 {
-    color: #17243b;
-    font-weight: 800;
-    margin-bottom: 15px;
-}
-
-.newsletter .form-control {
-    min-height: 45px;
-}
-
-/* 11. INNER PAGE BANNER */
-.page-banner,
-.contact-banner {
-    background: linear-gradient(135deg, #17243b, #344b69);
-    color: #fff;
-    text-align: center;
-    padding: 65px 20px;
-}
-
-.page-banner h1,
-.contact-banner h1 {
-    font-size: 42px;
-    font-weight: 800;
-    margin-bottom: 12px;
-}
-
-.page-banner p,
-.contact-banner p {
-    font-size: 17px;
-    color: #eee;
-    margin-bottom: 0;
-}
-
-/* 12. ABOUT PAGE */
-.about-img {
-    width: 100%;
-    height: 420px;
-    object-fit: cover;
-    border-radius: 12px;
-}
+/* 9. ABOUT PAGE */
 
 .about-section {
     padding: 60px 0;
@@ -325,45 +242,83 @@ main,
     line-height: 1.9;
 }
 
-/* 13. CONTACT PAGE */
+.about-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* ==========================================
+   10. CONTACT PAGE
+========================================== */
+
+/* Contact page main area */
+
 .contact-main {
+    flex: 1 0 auto;
+    width: 100%;
     background: #f5f6fa;
 }
 
+/* Contact banner */
+
 .contact-banner {
+    width: 100%;
+    background: #17243b;
+    color: #ffffff;
+    text-align: center;
     padding: 65px 20px;
 }
 
-.contact-section {
-    padding-top: 65px;
-    padding-bottom: 70px;
+.contact-banner h1 {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 15px;
 }
 
-.contact-info,
-.contact-form {
+.contact-banner p {
+    color: #eeeeee;
+    font-size: 17px;
+    margin-bottom: 0;
+    line-height: 1.7;
+}
+
+/* Contact section background */
+
+.contact-section {
+    width: 100%;
+    background: #f5f6fa;
+    padding: 65px 0 75px;
+}
+
+/* Contact information card */
+
+.contact-info {
+    width: 100%;
     height: 100%;
-    background: #fff;
+    background: #ffffff;
     padding: 35px;
     border-radius: 12px;
     box-shadow: 0 5px 25px rgba(0,0,0,0.08);
 }
 
-.contact-info h2,
-.contact-form h2 {
+.contact-info h2 {
     color: #17243b;
-    font-size: 27px;
+    font-size: 28px;
     font-weight: 800;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
 }
 
 .contact-info > p {
-    color: #666;
+    color: #666666;
     line-height: 1.8;
-    margin-bottom: 28px;
+    margin-bottom: 30px;
 }
 
 .contact-detail {
-    margin-bottom: 23px;
+    margin-bottom: 24px;
 }
 
 .contact-detail h5 {
@@ -374,13 +329,33 @@ main,
 }
 
 .contact-detail p {
-    color: #555;
+    color: #555555;
+    font-size: 15px;
     line-height: 1.7;
-    margin-bottom: 0;
+    margin-bottom: 3px;
+}
+
+/* Contact form card */
+
+.contact-form {
+    width: 100%;
+    height: 100%;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.contact-form h2 {
+    color: #17243b;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 25px;
 }
 
 .contact-form .form-label {
-    color: #333;
+    display: block;
+    color: #333333;
     font-weight: 600;
     margin-bottom: 8px;
 }
@@ -389,8 +364,9 @@ main,
     width: 100%;
     min-height: 45px;
     padding: 12px 15px;
-    border: 1px solid #ddd;
+    border: 1px solid #dddddd;
     border-radius: 7px;
+    background: #ffffff;
     font-size: 15px;
 }
 
@@ -402,31 +378,100 @@ main,
 .contact-form .form-control:focus {
     border-color: #b64f61;
     box-shadow: 0 0 5px rgba(182,79,97,0.2);
+    outline: none;
 }
 
+/* Send message button */
+
 .contact-btn {
+    display: inline-block;
     background: #b64f61;
-    color: #fff;
+    color: #ffffff;
     padding: 12px 30px;
     border: none;
     border-radius: 7px;
     font-size: 16px;
     font-weight: 700;
+    cursor: pointer;
     transition: 0.3s;
 }
 
 .contact-btn:hover {
     background: #17243b;
-    color: #fff;
+    color: #ffffff;
 }
 
-/* 14. CART PAGE */
+/* ==========================================
+   11. FOOTER - SAME NAVBAR COLOUR
+========================================== */
+
+.cam-footer {
+    width: 100%;
+    flex-shrink: 0;
+    background: #17243b !important;
+    color: #ffffff;
+    padding: 45px 0 15px;
+    margin-top: auto;
+    position: relative;
+    clear: both;
+}
+
+.cam-footer h3 {
+    color: #ffb3b3;
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.cam-footer h5 {
+    color: #ffb3b3;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.cam-footer p {
+    color: #dddddd;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.cam-footer a {
+    display: block;
+    color: #dddddd;
+    text-decoration: none;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.cam-footer a:hover {
+    color: #ffb3b3;
+}
+
+/* Footer copyright */
+
+.cam-footer .footer-bottom {
+    width: 100%;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 18px;
+}
+
+.cam-footer .footer-bottom p {
+    margin-bottom: 0;
+}
+
+/* ==========================================
+   12. CART PAGE
+========================================== */
+
 .cart-item,
 .cart-summary {
-    background: #fff;
+    background: #ffffff;
     padding: 22px;
     border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
     margin-bottom: 20px;
 }
 
@@ -438,12 +483,10 @@ main,
     border-radius: 8px;
 }
 
-.cart-summary h4 {
-    color: #17243b;
-    font-weight: 800;
-}
+/* ==========================================
+   13. LOGIN AND SIGNUP
+========================================== */
 
-/* 15. LOGIN AND SIGNUP */
 .auth-section {
     flex: 1 0 auto;
     display: flex;
@@ -455,105 +498,46 @@ main,
 .auth-card {
     width: 100%;
     max-width: 450px;
-    background: #fff;
+    background: #ffffff;
     padding: 35px;
     border-radius: 12px;
-    box-shadow: 0 5px 25px rgba(0,0,0,0.09);
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
 }
 
 .auth-card h2 {
-    text-align: center;
     color: #17243b;
+    text-align: center;
     font-weight: 800;
     margin-bottom: 25px;
 }
 
-/* 16. FOOTER */
-.footer,
-.cam-footer {
-    width: 100%;
-    flex-shrink: 0;
-    background: #17243b;
-    color: #fff;
-    padding: 45px 0 15px;
-    margin-top: auto;
-    position: relative;
-    clear: both;
-}
+/* ==========================================
+   14. TABLET RESPONSIVE
+========================================== */
 
-.footer h3,
-.cam-footer h3 {
-    color: #ffb3b3;
-    font-size: 25px;
-    font-weight: 800;
-    margin-bottom: 18px;
-}
-
-.footer h5,
-.cam-footer h5 {
-    color: #ffb3b3;
-    font-weight: 700;
-    margin-bottom: 18px;
-}
-
-.footer p,
-.cam-footer p {
-    color: #ddd;
-    line-height: 1.8;
-}
-
-.footer a,
-.cam-footer a {
-    display: block;
-    color: #ddd;
-    margin-bottom: 12px;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-.footer a:hover,
-.cam-footer a:hover {
-    color: #ffb3b3;
-}
-
-.footer-bottom {
-    width: 100%;
-    border-top: 1px solid rgba(255,255,255,0.2);
-    text-align: center;
-    margin-top: 25px;
-    padding-top: 18px;
-}
-
-.footer-bottom p {
-    margin-bottom: 0;
-}
-
-/* 17. TABLET RESPONSIVE */
 @media (max-width: 991px) {
 
-    .main-nav .nav-link,
     .cam-navbar .nav-link {
         margin-left: 0;
         padding: 10px 0;
     }
 
-    .navbar-collapse {
-        padding-top: 15px;
+    .cam-navbar .navbar-collapse {
+        padding-top: 12px;
     }
 
     .hero {
-        min-height: 400px;
         text-align: center;
+        min-height: auto;
+        padding: 55px 15px;
     }
 
     .hero img {
         margin: 25px auto 0;
-        max-height: 350px;
     }
 
     .contact-section {
-        padding-top: 45px;
-        padding-bottom: 50px;
+        padding: 45px 15px 55px;
     }
 
     .contact-info,
@@ -562,30 +546,35 @@ main,
     }
 }
 
-/* 18. MOBILE RESPONSIVE */
+/* ==========================================
+   15. MOBILE RESPONSIVE
+========================================== */
+
 @media (max-width: 767px) {
 
     body {
         font-size: 14px;
     }
 
-    .main-nav,
     .cam-navbar {
         padding: 12px 0;
     }
 
-    .main-nav .navbar-brand,
     .cam-navbar .navbar-brand {
         font-size: 21px;
     }
 
+    .cam-navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
     .hero {
-        min-height: auto;
-        padding: 55px 15px;
+        padding: 45px 15px;
     }
 
     .hero h1 {
-        font-size: 34px;
+        font-size: 32px;
     }
 
     .hero p {
@@ -597,19 +586,39 @@ main,
         font-size: 26px;
     }
 
-    .page-banner,
     .contact-banner {
         padding: 45px 15px;
     }
 
-    .page-banner h1,
     .contact-banner h1 {
-        font-size: 32px;
+        font-size: 31px;
     }
 
-    .page-banner p,
     .contact-banner p {
         font-size: 15px;
+    }
+
+    .contact-section {
+        padding: 35px 12px 45px;
+    }
+
+    .contact-info,
+    .contact-form {
+        height: auto;
+        padding: 25px 20px;
+    }
+
+    .contact-info h2,
+    .contact-form h2 {
+        font-size: 23px;
+    }
+
+    .contact-detail h5 {
+        font-size: 16px;
+    }
+
+    .contact-btn {
+        width: 100%;
     }
 
     .product-card img {
@@ -620,54 +629,21 @@ main,
         height: 200px;
     }
 
-    .about-section {
-        padding: 40px 0;
-    }
-
     .about-img {
         height: 280px;
     }
 
-    .contact-section {
-        padding: 35px 12px 45px;
-    }
-
-    .contact-info,
-    .contact-form {
-        padding: 25px 20px;
-        height: auto;
-    }
-
-    .contact-info h2,
-    .contact-form h2 {
-        font-size: 23px;
-    }
-
-    .contact-btn {
-        width: 100%;
-    }
-
-    .footer,
     .cam-footer {
         text-align: center;
         padding: 35px 15px 15px;
     }
 
-    .footer h3,
     .cam-footer h3 {
         font-size: 23px;
     }
 
-    .footer-bottom {
+    .cam-footer .footer-bottom {
         margin-top: 20px;
-    }
-
-    .cart-item {
-        text-align: center;
-    }
-
-    .cart-item img {
-        margin: 0 auto 15px;
     }
 
     .auth-card {
@@ -675,19 +651,16 @@ main,
     }
 }
 
-/* 19. SMALL MOBILE DEVICES */
+/* ==========================================
+   16. SMALL MOBILE RESPONSIVE
+========================================== */
+
 @media (max-width: 480px) {
 
-    .main-nav .navbar-brand,
     .cam-navbar .navbar-brand {
         font-size: 19px;
     }
 
-    .hero h1 {
-        font-size: 29px;
-    }
-
-    .page-banner h1,
     .contact-banner h1 {
         font-size: 28px;
     }
@@ -697,6 +670,11 @@ main,
         padding: 22px 16px;
     }
 
+    .contact-info h2,
+    .contact-form h2 {
+        font-size: 21px;
+    }
+
     .product-card img {
         height: 190px;
     }
@@ -704,5 +682,9 @@ main,
     .custom-btn,
     .shop-btn {
         padding: 10px 20px;
+    }
+
+    .cam-footer h5 {
+        font-size: 17px;
     }
 }
