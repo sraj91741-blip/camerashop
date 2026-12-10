@@ -585,11 +585,11 @@ img {
    FOOTER
 ========================= */
 
-footer {
-    position: relative;
-    width: 100%;
-    margin-top: 50px;
-    clear: both;
+.footer {
+    background: #101820;
+    color: white;
+    padding: 50px 0 25px;
+    margin-top: 20px;
 }
 
 .footer h3 {
@@ -624,16 +624,6 @@ footer {
 .footer hr {
     border-color: #65717c;
     margin: 30px 0 20px;
-}
-.footer-bottom {
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
-    text-align: center;
-    margin-top: 25px;
-    padding-top: 18px;
-}
-
-.footer-bottom p {
-    margin-bottom: 0;
 }
 
 /* =========================
