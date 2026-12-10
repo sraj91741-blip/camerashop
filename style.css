@@ -343,6 +343,16 @@ img {
     border-color: #ffc107;
     box-shadow: 0 0 0 0.2rem rgba(255,193,7,0.2);
 }
+.contact-page {
+    min-height: 75vh;
+    padding: 60px 0;
+    display: block;
+}
+
+.contact-page .container {
+    width: 100%;
+}
+
 
 /* =========================
    CART PAGE
@@ -446,11 +456,11 @@ img {
    FOOTER
 ========================= */
 
-.footer {
-    background: #101820;
-    color: white;
-    padding: 50px 0 25px;
-    margin-top: 20px;
+footer {
+    position: relative;
+    width: 100%;
+    margin-top: 50px;
+    clear: both;
 }
 
 .footer h3 {
