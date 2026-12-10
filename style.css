@@ -1,10 +1,11 @@
 
 /* ==========================================
-   CAMZILLA - COMPLETE WEBSITE STYLESHEET
-   Desktop, Tablet and Mobile Responsive
+   CAMZILLA - FINAL COMPLETE CSS
+   HTML + CSS + BOOTSTRAP
+   RESPONSIVE WEBSITE DESIGN
 ========================================== */
 
-/* 1. RESET AND GLOBAL SETTINGS */
+/* 1. GLOBAL SETTINGS */
 
 * {
     margin: 0;
@@ -36,7 +37,8 @@ a {
     text-decoration: none;
 }
 
-main {
+main,
+.contact-main {
     flex: 1 0 auto;
     width: 100%;
 }
@@ -79,7 +81,59 @@ main {
     box-shadow: none;
 }
 
-/* 3. COMMON SECTION */
+/* 3. HERO SECTION */
+
+.hero {
+    width: 100%;
+    min-height: 480px;
+    background: linear-gradient(135deg, #b64f61, #7e3547);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ffffff;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: contain;
+}
+
+/* 4. BUTTONS */
+
+.custom-btn,
+.shop-btn {
+    display: inline-block;
+    background: #17243b;
+    color: #ffffff;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.custom-btn:hover,
+.shop-btn:hover {
+    background: #ffffff;
+    color: #17243b;
+}
+
+/* 5. COMMON SECTION HEADINGS */
 
 .section-heading,
 .section-title {
@@ -91,101 +145,26 @@ main {
 }
 
 .section-subtitle {
-    color: #777;
+    color: #777777;
     text-align: center;
     margin-bottom: 35px;
 }
 
-/* 4. HOME HERO SECTION */
+/* 6. BENEFITS SECTION */
 
-.hero {
-    min-height: 480px;
-    background: linear-gradient(135deg, #17243b, #344b69);
-    color: #ffffff;
-    display: flex;
-    align-items: center;
-    padding: 60px 0;
-}
-
-.hero h1 {
-    font-size: 48px;
-    font-weight: 800;
-    margin-bottom: 20px;
-}
-
-.hero p {
-    font-size: 17px;
-    line-height: 1.8;
-}
-
-.hero img {
-    width: 100%;
-    max-height: 420px;
-    object-fit: contain;
-}
-
-/* 5. BUTTONS */
-
-.custom-btn,
-.shop-btn {
-    display: inline-block;
-    background: #b64f61;
-    color: #ffffff;
-    padding: 12px 28px;
-    border: none;
-    border-radius: 6px;
-    font-weight: 700;
-    transition: 0.3s;
-}
-
-.custom-btn:hover,
-.shop-btn:hover {
-    background: #17243b;
-    color: #ffffff;
-}
-
-/* 6. PRODUCT CARDS */
-
-.product-card {
+.benefit {
     height: 100%;
     background: #ffffff;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-    transition: 0.3s;
-}
-
-.product-card:hover {
-    transform: translateY(-5px);
-}
-
-.product-card img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-}
-
-.product-info {
-    padding: 20px;
+    padding: 25px 18px;
+    border-radius: 10px;
     text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
 }
 
-.product-info h5 {
+.benefit h5 {
     color: #17243b;
-    font-size: 18px;
     font-weight: 700;
-    margin-bottom: 10px;
-}
-
-.product-info p {
-    color: #666;
-    line-height: 1.6;
-}
-
-.product-info .price {
-    color: #b64f61;
-    font-size: 20px;
-    font-weight: 800;
+    margin: 12px 0;
 }
 
 /* 7. CATEGORY CARDS */
@@ -196,6 +175,11 @@ main {
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
 }
 
 .category-card img {
@@ -211,21 +195,111 @@ main {
     font-weight: 700;
 }
 
-/* 8. OFFER SECTION */
+/* 8. PRODUCT CARDS */
+
+.product-card {
+    height: 100%;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.product-info h5 {
+    color: #17243b;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    color: #666666;
+    line-height: 1.6;
+}
+
+.product-info .price {
+    color: #b64f61;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+/* 9. OFFER SECTION */
 
 .offer-section {
-    background: #17243b;
+    background: linear-gradient(135deg, #b64f61, #7e3547);
     color: #ffffff;
     text-align: center;
     padding: 55px 20px;
 }
 
 .offer-section h2 {
-    font-size: 32px;
+    font-size: 34px;
     font-weight: 800;
+    margin-bottom: 15px;
 }
 
-/* 9. ABOUT PAGE */
+.offer-section p {
+    line-height: 1.8;
+}
+
+/* 10. NEWSLETTER */
+
+.newsletter {
+    background: #fff0f2;
+    padding: 50px 15px;
+    text-align: center;
+}
+
+.newsletter h2 {
+    color: #17243b;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.newsletter .form-control {
+    min-height: 45px;
+}
+
+/* 11. PAGE BANNER */
+
+.page-banner {
+    background: linear-gradient(135deg, #b64f61, #7e3547);
+    color: #ffffff;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-banner h1 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.page-banner p {
+    font-size: 17px;
+    color: #eeeeee;
+}
+
+/* 12. ABOUT PAGE */
 
 .about-section {
     padding: 60px 0;
@@ -238,7 +312,7 @@ main {
 }
 
 .about-section p {
-    color: #666;
+    color: #666666;
     line-height: 1.9;
 }
 
@@ -250,22 +324,20 @@ main {
 }
 
 /* ==========================================
-   10. CONTACT PAGE
+   13. CONTACT PAGE
 ========================================== */
-
-/* Contact page main area */
 
 .contact-main {
     flex: 1 0 auto;
     width: 100%;
-    background: #f5f6fa;
+    background: #fff0f2;
 }
 
 /* Contact banner */
 
 .contact-banner {
     width: 100%;
-    background: #17243b;
+    background: linear-gradient(135deg, #b64f61, #7e3547);
     color: #ffffff;
     text-align: center;
     padding: 65px 20px;
@@ -279,17 +351,17 @@ main {
 }
 
 .contact-banner p {
-    color: #eeeeee;
+    color: #ffffff;
     font-size: 17px;
-    margin-bottom: 0;
     line-height: 1.7;
+    margin-bottom: 0;
 }
 
-/* Contact section background */
+/* Contact section */
 
 .contact-section {
     width: 100%;
-    background: #f5f6fa;
+    background: #fff0f2;
     padding: 65px 0 75px;
 }
 
@@ -335,7 +407,7 @@ main {
     margin-bottom: 3px;
 }
 
-/* Contact form card */
+/* Contact form */
 
 .contact-form {
     width: 100%;
@@ -381,7 +453,7 @@ main {
     outline: none;
 }
 
-/* Send message button */
+/* Contact button */
 
 .contact-btn {
     display: inline-block;
@@ -402,7 +474,61 @@ main {
 }
 
 /* ==========================================
-   11. FOOTER - SAME NAVBAR COLOUR
+   14. CART PAGE
+========================================== */
+
+.cart-item,
+.cart-summary {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    margin-bottom: 20px;
+}
+
+.cart-item img {
+    width: 100%;
+    max-width: 120px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cart-summary h4 {
+    color: #17243b;
+    font-weight: 800;
+}
+
+/* ==========================================
+   15. LOGIN AND SIGNUP
+========================================== */
+
+.auth-section {
+    flex: 1 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 15px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.auth-card h2 {
+    color: #17243b;
+    text-align: center;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+/* ==========================================
+   16. FOOTER
 ========================================== */
 
 .cam-footer {
@@ -448,8 +574,6 @@ main {
     color: #ffb3b3;
 }
 
-/* Footer copyright */
-
 .cam-footer .footer-bottom {
     width: 100%;
     border-top: 1px solid rgba(255,255,255,0.2);
@@ -463,56 +587,7 @@ main {
 }
 
 /* ==========================================
-   12. CART PAGE
-========================================== */
-
-.cart-item,
-.cart-summary {
-    background: #ffffff;
-    padding: 22px;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
-    margin-bottom: 20px;
-}
-
-.cart-item img {
-    width: 100%;
-    max-width: 120px;
-    height: 110px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-/* ==========================================
-   13. LOGIN AND SIGNUP
-========================================== */
-
-.auth-section {
-    flex: 1 0 auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 60px 15px;
-}
-
-.auth-card {
-    width: 100%;
-    max-width: 450px;
-    background: #ffffff;
-    padding: 35px;
-    border-radius: 12px;
-    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
-}
-
-.auth-card h2 {
-    color: #17243b;
-    text-align: center;
-    font-weight: 800;
-    margin-bottom: 25px;
-}
-
-/* ==========================================
-   14. TABLET RESPONSIVE
+   17. TABLET RESPONSIVE
 ========================================== */
 
 @media (max-width: 991px) {
@@ -527,13 +602,14 @@ main {
     }
 
     .hero {
-        text-align: center;
         min-height: auto;
+        text-align: center;
         padding: 55px 15px;
     }
 
     .hero img {
         margin: 25px auto 0;
+        max-height: 350px;
     }
 
     .contact-section {
@@ -547,7 +623,7 @@ main {
 }
 
 /* ==========================================
-   15. MOBILE RESPONSIVE
+   18. MOBILE RESPONSIVE
 ========================================== */
 
 @media (max-width: 767px) {
@@ -584,6 +660,14 @@ main {
     .section-heading,
     .section-title {
         font-size: 26px;
+    }
+
+    .page-banner {
+        padding: 45px 15px;
+    }
+
+    .page-banner h1 {
+        font-size: 31px;
     }
 
     .contact-banner {
@@ -652,7 +736,7 @@ main {
 }
 
 /* ==========================================
-   16. SMALL MOBILE RESPONSIVE
+   19. SMALL MOBILE RESPONSIVE
 ========================================== */
 
 @media (max-width: 480px) {
@@ -661,6 +745,11 @@ main {
         font-size: 19px;
     }
 
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .page-banner h1,
     .contact-banner h1 {
         font-size: 28px;
     }
